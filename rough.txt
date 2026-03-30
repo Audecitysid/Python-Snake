@@ -1,0 +1,60 @@
+highscore logic :
+
+check if file exists
+
+if( not file_exists):
+    #create the file with highscore as 0
+    
+
+#check the highscore and display it on the start screen + load it in a global variable
+
+...
+
+if(score > highscore):
+    highscore = score
+    
+#Game over conditions
+#write the value in the file
+
+
+AI mode logic :
+
+Option 1 : call the path function once per the food 
+
+Step 1. give the position of the snake body as obstacles and food as destination
+
+Step 2. code jumps to get path function
+
+Step 3. path function creates 2d list representing the grid and the obstacles
+
+Step 4. path function gives path to follow which then gets converted to key presses list
+
+Step 5. The key presses list contains all the key presses the snake needs to make to reach the food
+
+so the list now will iterate the key presses list whith the main game loop
+
+Step 6. once the snake eats the food back to Step 1
+
+
+
+Option 2 : call the path function in every iteration of the main game loop(easier to implement)
+
+Step 0. check if the AI mode is enabled... if yes call the path function
+
+Step 1. give the position of the snake body as obstacles and food as destination to the path function
+
+Step 2. code jumps to get path function
+
+Step 3. path function creates 2d list representing the grid and the obstacles
+
+Step 4. path function gives path to follow which then gets converted to next key press
+
+Step 5 path function returns the particular key press to make and the keypress is made and it gets executed
+
+
+
+
+
+
+
+
